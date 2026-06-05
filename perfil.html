@@ -1,0 +1,52 @@
+<head>
+    <meta charset="UTF-8">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="app">
+    <img src="img/fondos_y_logo/fondo de app.png" class="fondo">
+    <div class="perfil-container">
+        <h1>Mi perfil</h1>
+        <!-- FOTO PERFIL -->
+        <div class="foto-box">
+            <img
+                id="fotoPerfil"
+                class="foto-perfil"
+                src="img/Geminis.png"
+                onclick="mostrarAvatares()"
+            >
+        </div>
+        <!-- AVATARES -->
+        <div class="avatars" id="listaAvatares">
+            <img src="img/perfiles/gojo.png" onclick="elegirAvatar(this)">
+            <img src="img/perfiles/girl_selva.png" onclick="elegirAvatar(this)">
+            <img src="img/perfiles/Nezuko.png" onclick="elegirAvatar(this)">
+            <img src="img/perfiles/Halo.png" onclick="elegirAvatar(this)">
+            <img src="img/perfiles/nice.png" onclick="elegirAvatar(this)">
+            <img src="img/perfiles/lol.png" onclick="elegirAvatar(this)">
+            <img src="img/perfiles/gameover.png" onclick="elegirAvatar(this)">
+            <img src="img/perfiles/itachi.png" onclick="elegirAvatar(this)">
+        </div>
+        <!-- INFO -->
+        <p id="nombreUsuario"></p>
+        <input type="email" id="correo" readonly>
+        <input type="number" id="edad">
+        <p id="comprados">
+            Juegos comprados: 0
+        </p>
+        <!-- BOTONES -->
+        <button onclick="window.location.href='favoritos.html'">
+            Favoritos
+        </button>
+        <button class="guardarPerfil" onclick="guardarPerfil()">
+            Guardar datos
+        </button>
+        <button class="P_volver" onclick="volver()">
+            ⬅ Volver
+        </button>
+        <button class="logout" onclick="cerrarSesion()">
+            Cerrar sesión
+        </button>
+    </div>
+    <script src="script.js"></script>
+</body>

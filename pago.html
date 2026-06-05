@@ -1,0 +1,32 @@
+<head>
+    <meta charset="UTF-8">
+    <title>Pago</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="app">
+    <!-- FONDO -->
+    <img src="img/fondos_y_logo/fondo de app.png" class="fondo" />
+    <!-- CONTENEDOR -->
+    <div class="perfil-container">
+        <h1>💳 Método de pago</h1>
+        <!-- TARJETA -->
+        <input type="text" id="nombreTarjeta" placeholder="Nombre del titular" />
+        <input type="text" id="numeroTarjeta" maxlength="16" placeholder="Número de tarjeta" />
+        <div style="display: flex; gap: 10px">
+            <input type="text" id="fechaTarjeta" maxlength="5" placeholder="MM/AA" />
+            <input type="password" id="cvvTarjeta" maxlength="3" placeholder="CVV" />
+        </div>
+        <!-- GUARDAR -->
+        <div style="margin-top: 15px">
+            <input type="checkbox" id="guardarDatos" />
+            <label for="guardarDatos"> Guardar datos de tarjeta </label>
+        </div>
+        <!-- TOTAL -->
+        <h2 id="totalPago">Total: $0</h2>
+        <!-- BOTONES -->
+        <button onclick="confirmarPago()">Confirmar compra</button>
+        <br /><br />
+        <button class="P_volver" onclick="window.location.href='carrito.html'">⬅ Volver</button>
+    </div>
+    <script src="script.js"></script>
+</body>

@@ -1,0 +1,37 @@
+    <head>
+        <meta charset="UTF-8">
+        <title>DECYA</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <div class="pantalla">
+            <!-- FONDO -->
+            <img src="img/fondos_y_logo/Cosmico_estelar.jpg" class="fondo-img" />
+            <!-- LOGO -->
+            <img src="img/fondos_y_logo/F_Circular.png" class="logo" />
+            <!-- LOGIN -->
+            <div class="contenido">
+                <div class="login-box">
+                    <h2 id="tituloForm">Iniciar sesión</h2>
+                    <!-- REGISTRO -->
+                    <div id="registroCampos" style="display: none">
+                        <input type="text" id="nombre" placeholder="Nombre" />
+                        <input type="text" id="apellido" placeholder="Apellido" />
+                        <input type="number" id="edad" placeholder="Edad" />
+                        <input type="text" id="nuevoUsuario" placeholder="Usuario" />
+                    </div>
+                    <!-- SIEMPRE -->
+                    <input type="email" id="correo" placeholder="Correo" />
+                    <div class="password-box">
+                        <input type="password" id="password" placeholder="Contraseña" />
+                        <span class="ojo" onclick="verPassword()">👁</span>
+                    </div>
+                    <!-- BOTONES -->
+                    <button id="btnPrincipal" onclick="entrar()">Iniciar sesión</button>
+                    <p class="texto" id="textoCambio">¿No tienes cuenta?</p>
+                    <button onclick="mostrarRegistro()">Crear cuenta</button>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>

@@ -1,0 +1,7 @@
+{
+    "livePreviewUseDevServer": true,
+    "livePreviewServerURL": "https://localhoost5000.com/",
+    "livePreviewServerProjectPath": "/DECYA",
+    "livePreviewHotReloadSupported": false,
+    "livePreviewFramework": "Custom"
+}

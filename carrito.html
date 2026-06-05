@@ -1,0 +1,20 @@
+<head>
+    <meta charset="UTF-8">
+    <title>Carrito</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="app">
+    <img src="img/fondos_y_logo/fondo de app.png" class="fondo" />
+    <div class="carrito-page">
+        <h1>🛒 Carrito</h1>
+        <!-- PRODUCTOS -->
+        <div id="listaCarrito" class="productos"></div>
+        <!-- RESUMEN -->
+        <div class="resumen-carrito">
+            <h2 class="textoTotal"> Total: <span id="totalCarrito">$0</span> </h2>
+            <button onclick="irPago()">Comprar todo</button>
+            <button class="P_volver" onclick="volver()">⬅ Volver</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>

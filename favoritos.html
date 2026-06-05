@@ -1,0 +1,17 @@
+<head>
+    <meta charset="UTF-8">
+    <title>Favoritos</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="app">
+    <!-- FONDO -->
+    <img src="img/fondos_y_logo/fondo de app.png" class="fondo" />
+    <!-- BOTÓN VOLVER -->
+    <button class="btn-volver" onclick="volver()">⬅ Volver</button>
+    <!-- TÍTULO -->
+    <h1 class="titulo">Tus favoritos</h1>
+    <input type="text" id="buscadorProductos" placeholder="Buscar juego..." onkeyup="buscarJuego()" />
+    <!-- CONTENEDOR -->
+    <div id="listaFavoritos" class="productos"></div>
+    <script src="script.js"></script>
+</body>

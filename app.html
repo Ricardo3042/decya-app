@@ -1,0 +1,100 @@
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="app">
+    <!-- FONDO -->
+    <img src="img/fondos_y_logo/fondo de app.png" class="fondo" />
+    <!-- NAVBAR -->
+    <div class="decya-app" onclick="location.reload()">
+        <strong><i>DECYA</i></strong>
+    </div>
+    <!-- MENU USUARIO -->
+    <div id="menuUsuario" class="menu-usuario">
+        <button onclick="irPerfil()">Mi perfil</button>
+        <button onclick="irComprados()">Comprados</button>
+        <button onclick="cerrarSesion()">Cerrar sesión</button>
+    </div>
+    <!-- NOTIFICACIONES -->
+    <div id="notificaciones" class="notificaciones"></div>
+    <header class="navbar">
+        <nav class="menu">
+            <a href="#" onclick="irInicio()">Inicio</a>
+            <a href="#" onclick="verOfertas()">Ofertas</a>
+            <a href="#" onclick="irComprados()">Comprados</a>
+            <a href="favoritos.html">Favoritos</a>
+            <a href="perfil.html">Mi cuenta</a>
+        </nav>
+        <div class="acciones">
+            <input type="text" id="buscador" placeholder="Buscando Categoria..." onkeyup="buscarCategoria()" />
+            <span class="icono" onclick="verNotificaciones()">🔔</span>
+            <span class="icono1" onclick="window.location.href='carrito.html'"> 🛒 </span>
+            <span class="usuario" onclick="verUsuario()">👤</span>
+        </div>
+    </header>
+    <h1>Productos</h1>
+    <!-- PRODUCTOS -->
+    <div class="categorias">
+        <div class="categoria" onclick="verCategoria('accion')">
+            <img src="img/categorias/accion.jpg" />
+            <span>Acción</span>
+        </div>
+        <div class="categoria" onclick="verCategoria('rpg')">
+            <img src="img/categorias/rpg.jpg" />
+            <span>RPG</span>
+        </div>
+        <div class="categoria" onclick="verCategoria('terror')">
+            <img src="img/categorias/terror.jpg" />
+            <span>Terror</span>
+        </div>
+        <div class="categoria" onclick="verCategoria('aventura')">
+            <img src="img/categorias/aventura.jpg" />
+            <span>Aventura</span>
+        </div>
+        <div class="categoria" onclick="verCategoria('estrategia')">
+            <img src="img/categorias/estrategia.jpg" />
+            <span>Estrategia</span>
+        </div>
+        <div class="categoria" onclick="verCategoria('zombies')">
+            <img src="img/categorias/zombies.jpg" />
+            <span>Zombies</span>
+        </div>
+        <div class="categoria" onclick="verCategoria('deportes')">
+            <img src="img/categorias/deportes.jpg" />
+            <span>Deportes</span>
+        </div>
+        <div class="categoria" onclick="verCategoria('peleas')">
+            <img src="img/categorias/peleas.jpg" />
+            <span>Peleas</span>
+        </div>
+        <div class="categoria" onclick="verCategoria('carreras')">
+            <img src="img/categorias/carreras.jpg" />
+            <span>Carreras</span>
+        </div>
+        <div class="categoria" onclick="verCategoria('infantil')">
+            <img src="img/categorias/infantil.jpg" />
+            <span>Infantil</span>
+        </div>
+        <div class="categoria" onclick="verCategoria('simulador')">
+            <img src="img/categorias/simulador.jpg" />
+            <span>Simulador</span>
+        </div>
+        <div class="categoria" onclick="verCategoria('multijugador')">
+            <img src="img/categorias/multijugador.jpg" />
+            <span>Multijugador</span>
+        </div>
+        <div class="categoria" onclick="verCategoria('solitario')">
+            <img src="img/categorias/solitario.jpg" />
+            <span>Solitario</span>
+        </div>
+        <div class="categoria" onclick="verCategoria('musical')">
+            <img src="img/categorias/musical.jpg" />
+            <span>Musica</span>
+        </div>
+    </div>
+    <div id="productos" class="productos"></div>
+    <!-- CARRITO -->
+    <div id="carrito" class="carrito"></div>
+    <script src="script.js"></script>
+</body>
